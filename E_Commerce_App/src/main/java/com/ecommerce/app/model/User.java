@@ -8,7 +8,8 @@ import lombok.Data;
 @Table(name="users",uniqueConstraints={
         @UniqueConstraint(columnNames = "user_email")
 })
-class User {
+
+public class User {
     @Id
     @SequenceGenerator(
         name = "id_gen",
